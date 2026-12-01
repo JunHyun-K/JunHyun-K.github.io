@@ -66,22 +66,30 @@
                 <span class="pub__result">State-of-the-art anytime last-iterate rate <span class="math"><i>O</i>(<i>t</i><sup>−1/4</sup>)</span> for constrained stochastic monotone VIs with a single-call, single-loop method, and the optimal <span class="math"><i>O</i>(<i>t</i><sup>−1/2</sup>)</span> with STORM variance reduction.</span>
               </div>
             </li>
+            <li class="pub" id="pub-3">
+              <span class="pub__n" aria-hidden="true">[3]</span>
+              <div class="pub__body">
+                <span class="pub__title">How Cross-Entropy Shapes Representation Geometry: The Role of Model Capacity and Label Sparsity</span>
+                <span class="pub__meta">Tina Behnia, <strong>Jun-Hyun Kim</strong> and Christos Thrampoulidis <span class="sep" aria-hidden="true">·</span> <em>Under review</em></span>
+                <span class="pub__result">Representations learned with cross-entropy depend strongly on how the model is trained: weight tying and label smoothing change their geometry, which quadratic approximations can miss.</span>
+              </div>
+            </li>
           </ol>
         </div>
 
         <div class="group">
           <h3 class="label">Workshop papers</h3>
           <ol class="pubs">
-            <li class="pub" id="pub-3">
-              <span class="pub__n" aria-hidden="true">[3]</span>
+            <li class="pub" id="pub-4">
+              <span class="pub__n" aria-hidden="true">[4]</span>
               <div class="pub__body">
                 <a class="pub__title" href="https://openreview.net/forum?id=jgLLtVTu0a">Stochastic Line Search under Nonuniform Smoothness beyond Interpolation</a>
                 <span class="pub__meta"><strong>Jun-Hyun Kim</strong> and Mark Schmidt <span class="sep" aria-hidden="true">·</span> <em>OPT 2026 (NeurIPS workshop)</em> <span class="sep" aria-hidden="true">·</span> <a href="https://openreview.net/forum?id=jgLLtVTu0a">OpenReview</a></span>
                 <span class="pub__result">The first convergence guarantee for stochastic line search without interpolation, under nonuniform smoothness, using the STORM estimator.</span>
               </div>
             </li>
-            <li class="pub" id="pub-4">
-              <span class="pub__n" aria-hidden="true">[4]</span>
+            <li class="pub" id="pub-5">
+              <span class="pub__n" aria-hidden="true">[5]</span>
               <div class="pub__body">
                 <a class="pub__title" href="https://openreview.net/forum?id=Ri4ZtbSDWs">Increasing-Batch AdGD under Glocal Smoothness</a>
                 <span class="pub__meta"><strong>Jun-Hyun Kim</strong>*, Param Mody*, Curtis Fox and Mark Schmidt <span class="sep" aria-hidden="true">·</span> <em>OPT 2026 (NeurIPS workshop)</em> <span class="sep" aria-hidden="true">·</span> <a href="https://openreview.net/forum?id=Ri4ZtbSDWs">OpenReview</a> <span class="sep" aria-hidden="true">·</span> *equal contribution</span>
@@ -132,8 +140,8 @@
           <p class="theme__text">
             A line search adapts the stepsize to local curvature, but a step accepted on one sample need not decrease the
             full objective. I study when stepsizes chosen from samples still come with guarantees: a line search with the
-            STORM estimator, without interpolation <a class="cite" href="#pub-3">[3]</a>, and adaptive gradient descent
-            with increasing batches <a class="cite" href="#pub-4">[4]</a>. In both, the stepsize follows local smoothness
+            STORM estimator, without interpolation <a class="cite" href="#pub-4">[4]</a>, and adaptive gradient descent
+            with increasing batches <a class="cite" href="#pub-5">[5]</a>. In both, the stepsize follows local smoothness
             instead of one global constant.
           </p>
           <!-- Figure 2: drawn by src/figures/figure2.js; hidden when JavaScript is off -->
@@ -166,7 +174,7 @@
           <p class="theme__text">
             When embeddings are trained with cross-entropy to predict neighbouring nodes in a graph, their geometry can
             reflect the shape of the graph. I study how this geometry depends on the loss and the model, using KKT
-            conditions and eigenvalue spectra.
+            conditions and eigenvalue spectra <a class="cite" href="#pub-3">[3]</a>.
           </p>
         </article>
       </section>
@@ -233,7 +241,7 @@
       </section>
 
       <footer class="footer">
-        <span>© 2026 JunHyun Kim · Last updated November 2026</span>
+        <span>© 2026 JunHyun Kim · Last updated December 2026</span>
         <button type="button" class="text-button" id="theme-toggle" hidden>Dark theme</button>
       </footer>
     </main>
